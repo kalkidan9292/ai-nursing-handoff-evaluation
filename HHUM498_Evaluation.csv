@@ -1,0 +1,75 @@
+﻿case_id,method,summary,essential_items_total,essential_items_preserved,omissions,inaccuracies,unsupported_additions,reviewer_notes,reviewed
+P01,general,"Temperature increased from 99.1°F to 101.8°F. Oxygen saturation decreased to 91% on room air, and oxygen was initiated at 2 L/min via nasal cannula. Blood cultures were collected, with results pending. The incoming nurse should reassess oxygen saturation and follow up on the culture results.",6,6,0,0,0,Pilot: preliminary checklist review; checklist was visible during generation.,yes
+P01,sbar,"Situation: Patient experienced an increase in temperature to 101.8°F and a decrease in oxygen saturation to 91% on room air. Background: Temperature was previously 99.1°F. Assessment: Oxygen was started at 2 L/min via nasal cannula. Blood cultures were collected, and results are pending. Recommendation: Reassess oxygen saturation and follow up on blood culture results.",6,6,0,0,0,Pilot: preliminary checklist review; checklist was visible during generation.,yes
+P02,general,"Following abdominal surgery, the patient's pain increased from 3/10 to 7/10 at 16:00. Prescribed analgesic was administered at 16:15, and pain improved to 4/10 at 17:00. The dressing remained dry. The patient has not yet ambulated since surgery. The incoming nurse should assist with first ambulation and reassess pain.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P02,sbar,"Situation: Postoperative patient following abdominal surgery with pain currently rated 4/10 at the last assessment.
+
+Background: Pain increased from 3/10 to 7/10 at 16:00. Prescribed analgesic was administered at 16:15.
+
+Assessment: Pain improved to 4/10 at 17:00. The dressing remained dry. The patient has not yet ambulated since surgery.
+
+Recommendation: Assist the patient with first ambulation and reassess pain.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P03,general,"The patient's blood glucose was 68 mg/dL at 11:30. The patient was awake and reported shakiness. Juice was administered per unit protocol, and repeat blood glucose improved to 92 mg/dL at 11:50. Lunch intake was limited. The incoming nurse should continue scheduled glucose checks and monitor food intake.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P03,sbar,"Situation: Patient experienced low blood glucose of 68 mg/dL at 11:30 and reported shakiness while awake.
+
+Background: Juice was administered per unit protocol.
+
+Assessment: Repeat blood glucose improved to 92 mg/dL at 11:50. Lunch intake was limited.
+
+Recommendation: Continue scheduled glucose checks and monitor food intake.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P04,general,"The patient reported dizziness upon standing at 14:00, with blood pressure of 108/70 sitting and 92/60 standing. No fall occurred. The call bell was placed within reach, and assisted mobility was reinforced. The provider was notified, and a response is pending. The incoming nurse should assist with all transfers and follow up with the provider.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P04,sbar,"Situation: Patient reported dizziness upon standing at 14:00.
+
+Background: No fall occurred. The call bell was placed within reach, and assisted mobility was reinforced.
+
+Assessment: Blood pressure was 108/70 sitting and 92/60 standing. The provider was notified, and a response is pending.
+
+Recommendation: Assist with all transfers and follow up with the provider.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P05,general,"The patient developed chills at 18:00 with a temperature of 100.9°F and a heart rate of 108 beats/min. The provider was notified and ordered a urinalysis. The specimen was sent, and results are pending. The patient remained alert. The incoming nurse should check urinalysis results and repeat vital signs.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P05,sbar,"Situation: Patient developed chills at 18:00 with a temperature of 100.9°F.
+
+Background: The provider was notified and ordered a urinalysis. The specimen was sent.
+
+Assessment: Heart rate was 108 beats/min. The patient remained alert, and urinalysis results are pending.
+
+Recommendation: Check urinalysis results and repeat vital signs.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P06,general,"The patient with heart failure had an intake of 900 mL and output of 450 mL this shift. Weight increased by 1.2 kg since yesterday, and mild ankle swelling was noted. No shortness of breath at rest was reported. The provider was updated, with no new orders yet. The incoming nurse should monitor intake/output and daily weight.",8,8,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P06,sbar,"Situation: Patient with heart failure has gained 1.2 kg since yesterday and has mild ankle swelling.
+
+Background: The provider was updated, with no new orders yet.
+
+Assessment: Intake was 900 mL and output was 450 mL this shift. No shortness of breath at rest was reported.
+
+Recommendation: Monitor intake/output and daily weight.",8,8,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P07,general,"The patient's left lower-leg dressing was changed at 10:00. A small amount of serous drainage without odor was noted. The surrounding skin was mildly red, and the redness was marked for comparison. A wound-care consult was requested but has not yet been completed. The incoming nurse should reassess redness and confirm the consult.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P07,sbar,"Situation: Patient has mild redness surrounding the left lower-leg wound.
+
+Background: The dressing was changed at 10:00. A wound-care consult was requested but has not yet been completed.
+
+Assessment: A small amount of serous drainage without odor was noted. Surrounding skin was mildly red, and the redness was marked for comparison.
+
+Recommendation: Reassess redness and confirm the wound-care consult.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained. SBAR repeats redness finding.,yes
+P08,general,"The patient with asthma reported increased wheezing at 13:00, with a respiratory rate of 24/min and oxygen saturation of 95% on room air. The prescribed inhaler was administered, and wheezing decreased on reassessment. A respiratory therapy evaluation was requested and remains pending. The incoming nurse should monitor breathing and follow up on the evaluation.",8,8,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P08,sbar,"Situation: Patient with asthma reported increased wheezing at 13:00.
+
+Background: The prescribed inhaler was administered, and a respiratory therapy evaluation was requested.
+
+Assessment: Respiratory rate was 24/min, and oxygen saturation was 95% on room air. Wheezing decreased on reassessment. Respiratory therapy evaluation remains pending.
+
+Recommendation: Monitor breathing and follow up on the respiratory therapy evaluation.",8,8,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P09,general,"The patient was oriented to person and place in the morning but became confused about the date at 19:00. No fall or injury was reported. Blood glucose was 104 mg/dL. The provider was notified and ordered a basic metabolic panel. Blood was drawn, and results are pending. The incoming nurse should reassess orientation and review lab results.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P09,sbar,"Situation: Patient became confused about the date at 19:00.
+
+Background: The patient was oriented to person and place in the morning. No fall or injury was reported.
+
+Assessment: Blood glucose was 104 mg/dL. The provider was notified and ordered a basic metabolic panel. Blood was drawn, and results are pending.
+
+Recommendation: Reassess orientation and review lab results.",7,7,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P10,general,"The patient is expected to discharge tomorrow if cleared by the provider. Medication teaching has started, but the patient still has questions about the new prescription schedule. Transportation has not been confirmed. A physical therapy assessment is scheduled for 09:00 tomorrow. The incoming nurse should complete medication teaching, confirm transportation, and follow up on the physical therapy assessment.",8,8,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
+P10,sbar,"Situation: Patient is expected to discharge tomorrow, pending provider clearance.
+
+Background: Medication teaching has started, and a physical therapy assessment is scheduled for 09:00 tomorrow.
+
+Assessment: The patient still has questions about the new prescription schedule. Transportation has not been confirmed.
+
+Recommendation: Complete medication teaching, confirm transportation, and follow up on the physical therapy assessment.",8,8,0,0,0,Preliminary checklist review; all listed essential details retained.,yes
